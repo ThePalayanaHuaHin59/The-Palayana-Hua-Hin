@@ -2,1473 +2,525 @@
 <!DOCTYPE html>
 <html lang="th">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    
-    <title>Resort Ocean Marinat Pattaya | EXCLUSIVE BOOKING SYSTEM</title>
-    
-    <link rel="icon" type="image/jpeg" href="https://scontent-bkk1-1.xx.fbcdn.net/v/t39.30808-6/473603589_588083504155776_3047720295070433536_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=nBRqvhyncGIQ7kNvwEKlQXk&_nc_oc=AdpNUw3Lo5YoMx1YdLhXedJaoX8LaCHqdjUCYSfcKa6y2Sa4imYHobrclAIapITm6Ho&_nc_zt=23&_nc_ht=scontent-bkk1-1.xx&_nc_gid=878O-5OlEfnKKamhrlLDXA&_nc_ss=7b2a8&oh=00_Af43bx6ZBKtiIWxIr1n6h7dDESAJmUtrG4bjg_VelvwGGQ&oe=6A126F69">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>The Palayana Hua Hin | Beachfront Resort</title>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://scontent-bkk1-1.xx.fbcdn.net/v/t39.30808-6/473603589_588083504155776_3047720295070433536_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=nBRqvhyncGIQ7kNvwEKlQXk&_nc_oc=AdpNUw3Lo5YoMx1YdLhXedJaoX8LaCHqdjUCYSfcKa6y2Sa4imYHobrclAIapITm6Ho&_nc_zt=23&_nc_ht=scontent-bkk1-1.xx&_nc_gid=878O-5OlEfnKKamhrlLDXA&_nc_ss=7b2a8&oh=00_Af43bx6ZBKtiIWxIr1n6h7dDESAJmUtrG4bjg_VelvwGGQ&oe=6A126F69" rel="stylesheet">
-    
- <style>
-    body {
-        font-family: 'IBM Plex Sans Thai', sans-serif;
-        background:
-            radial-gradient(circle at top right, rgba(51,66,144,0.25), transparent 30%),
-            radial-gradient(circle at bottom left, rgba(255,180,80,0.15), transparent 25%),
-            linear-gradient(135deg, #1f2750 0%, #334290 40%, #1f295c 100%);
-        color: #f8fafc;
-        min-height: 100vh;
-        overflow-x: hidden;
-    }
+<link href="https://fonts.googleapis.com/css2?family=Prompt:wght@300;400;500;600&family=Playfair+Display:wght@300;400;500&display=swap" rel="stylesheet">
 
-    h1, h2, h3, .logo-font {
-        font-family: 'Cinzel', serif;
-    }
-
-    .promo-banner {
-        background: linear-gradient(90deg, #ffffff 0%, #1e3a8a 100%);
-        box-shadow: 0 10px 30px rgba(51,66,144,0.4);
-    }
-
-    .room-card {
-        transition: all 0.4s ease;
-        border: 1px solid rgba(255, 255, 255, 0.192);
-        display: flex;
-        flex-direction: column;
-        overflow: hidden;
-        border-radius: 2rem;
-        background: rgba(75, 70, 70, 0.05);
-        backdrop-filter: blur(18px);
-        box-shadow: 0 20px 50px rgba(0,0,0,0.35);
-    }
-
-    .room-card:hover {
-        transform: translateY(-8px);
-        box-shadow: 0 30px 60px rgba(255, 255, 255, 0.45);
-        border-color: rgba(255, 255, 255, 0.15);
-    }
-
-    .discount-badge {
-        background: linear-gradient(135deg, #334290 0%, #647cff 100%);
-        color: white;
-        padding: 10px 18px;
-        border-radius: 999px;
-        font-weight: 900;
-        font-size: 13px;
-        z-index: 20;
-        box-shadow: 0 10px 30px rgba(255, 255, 255, 0.5);
-        animation: pulse 2s infinite;
-        backdrop-filter: blur(10px);
-    }
-
-    @keyframes pulse {
-        0% { transform: scale(1); }
-        50% { transform: scale(1.05); }
-        100% { transform: scale(1); }
-    }
-
-    .fac-label {
-        font-size: 10px;
-        font-weight: 700;
-        color: #94a3b8;
-        text-transform: uppercase;
-        letter-spacing: 0.08em;
-    }
-
-    .fac-value {
-        font-size: 13px;
-        font-weight: 500;
-        color: #f8fafc;
-        margin-bottom: 4px;
-    }
-
-    .btn-booking {
-        background: linear-gradient(135deg, #3b5ac2 0%, #334290 100%);
-        transition: all 0.3s ease;
-        border-radius: 1rem;
-        box-shadow: 0 10px 30px rgba(51,66,144,0.4);
-        padding: 14px 28px;
-
-    }
-
-    .btn-booking:hover {
-        transform: scale(1.03);
-        box-shadow: 0 15px 40px rgba(51,66,144,0.6);
-    }
-
-    .slider-container {
-        position: relative;
-        overflow: hidden;
-        width: 100%;
-        height: 450px;
-        background: #000;
-    }
-
-    .slider-wrapper {
-        display: flex;
-        transition: transform 0.6s cubic-bezier(0.23, 1, 0.32, 1);
-        height: 100%;
-    }
-
-    .slider-item {
-        min-width: 100%;
-        height: 100%;
-        object-fit: cover;
-    }
-
-    .nav-btn {
-        background: rgba(255,255,255,0.15);
-        backdrop-filter: blur(10px);
-        width: 50px;
-        height: 50px;
-        border-radius: 50%;
-        font-weight: bold;
-        color: white;
-        transition: all 0.3s;
-        border: 1px solid rgba(255,255,255,0.2);
-    }
-
-    .nav-btn:hover {
-        background: rgba(255,255,255,0.25);
-        transform: scale(1.1);
-    }
-
-    .date-input,
-    .select-input {
-        border: 1px solid rgba(255,255,255,0.1);
-        background: rgba(255,255,255,0.05);
-        color: white;
-        padding: 12px;
-        border-radius: 14px;
-        font-weight: 600;
-        font-size: 12px;
-        outline: none;
-        backdrop-filter: blur(10px);
-    }
-
-    .amenity-tag {
-        display: flex;
-        flex-direction: column;
-        border-left: 2px solid rgba(255,255,255,0.1);
-        padding-left: 12px;
-        margin-bottom: 10px;
-    }
-
-    /* Extra Bed Premium */
-
-    .extra-bed-section {
-        background: rgba(255,255,255,0.04);
-        border: 1px solid rgba(255,255,255,0.08);
-        backdrop-filter: blur(12px);
-        border-radius: 20px;
-        padding: 16px 20px;
-        margin-top: 20px;
-    }
-
-    .extra-bed-section.orange-theme {
-        border-color: rgba(31, 31, 32, 0.5);
-        background: rgba(248, 248, 248, 0.08);
-    }
-
-    .extra-bed-label {
-        font-size: 11px;
-        font-weight: 800;
-        color: #cbd5e1;
-        text-transform: uppercase;
-        letter-spacing: 0.15em;
-        margin-bottom: 12px;
-        display: flex;
-        align-items: center;
-        gap: 6px;
-    }
-
-    .extra-bed-label.orange {
-        color: #93c5fd;
-    }
-
-    .extra-bed-controls {
-        display: flex;
-        align-items: center;
-        background: rgba(255,255,255,0.05);
-        border: 1px solid rgba(255,255,255,0.08);
-        border-radius: 14px;
-        overflow: hidden;
-        width: fit-content;
-    }
-
-    .bed-btn {
-        width: 42px;
-        height: 42px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-        font-size: 18px;
-        font-weight: 900;
-        cursor: pointer;
-        background: transparent;
-        border: none;
-        color: white;
-        transition: all 0.2s;
-    }
-
-    .bed-btn:hover:not(:disabled) {
-        background: rgba(255, 254, 254, 0.08);
-    }
-
-    .bed-btn:disabled {
-        opacity: 0.3;
-        cursor: not-allowed;
-    }
-
-    .bed-count {
-        min-width: 50px;
-        text-align: center;
-        font-size: 16px;
-        font-weight: 900;
-        color: white;
-        border-left: 1px solid rgba(255,255,255,0.08);
-        border-right: 1px solid rgba(255,255,255,0.08);
-        height: 42px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .extra-bed-info {
-        font-size: 11px;
-        color: #cbd5e1;
-        margin-top: 8px;
-        font-weight: 500;
-    }
-
-    .extra-bed-cost {
-        font-size: 13px;
-        font-weight: 800;
-        color: #cbd5e1;
-        margin-top: 4px;
-    }
-
-    body {
-        font-family: 'IBM Plex Sans Thai', sans-serif;
-        background:
-            radial-gradient(circle at top right, rgba(51,66,144,0.25), transparent 30%),
-            radial-gradient(circle at bottom left, rgba(255,180,80,0.15), transparent 25%),
-            linear-gradient(135deg, #1f2750 0%, #334290 40%, #1f295c 100%);
-        color: #f8fafc;
-        min-height: 100vh;
-        overflow-x: hidden;
-    }
-
-    /* PRICE BOX */
-
-
-.price-main{
-    font-size:28px;
-    font-weight:900;
-    color:white;
-    font-family:'Cormorant Garamond', serif;
+<style>
+:root{
+  --green:#263b32;
+  --deep:#172a24;
+  --gold:#c3a477;
+  --cream:#f6f3ed;
+  --text:#454b43;
 }
 
-.price-night{
-    font-size:12px;
-    color:rgba(255,255,255,0.7);
+*{margin:0;padding:0;box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{font-family:'Prompt',sans-serif;color:var(--text);background:var(--cream)}
+a{text-decoration:none;color:inherit}
+
+/* NAVIGATION */
+.navbar{
+  position:absolute;top:0;left:0;width:100%;height:82px;
+  display:flex;align-items:center;justify-content:space-between;
+  padding:0 6%;z-index:10;
+  border-bottom:1px solid #ffffff45;color:white;
+}
+.logo{
+  font-family:'Playfair Display',serif;
+  font-size:23px;letter-spacing:2px;line-height:1.1;
+}
+.logo span{
+  display:block;font-family:'Prompt',sans-serif;
+  font-size:9px;letter-spacing:4px;color:#e0c59b;margin-top:6px;
+}
+.nav-links{display:flex;gap:34px;align-items:center}
+.nav-links a{font-size:12px;color:#fff;transition:.25s}
+.nav-links a:hover{color:#e0c59b}
+.languages{display:flex;gap:9px;align-items:center}
+.languages button{
+  border:0;background:none;color:white;opacity:.7;
+  font-family:inherit;font-size:11px;cursor:pointer
+}
+.languages button.active,.languages button:hover{opacity:1;color:#e4c596}
+
+/* HERO */
+.hero{
+  min-height:760px;height:100vh;max-height:1000px;
+  position:relative;color:white;
+  background:
+    linear-gradient(90deg,#14282080,#14282030 65%,#14282055),
+    linear-gradient(180deg,#14282055 0%,transparent 40%,#142820b8 100%),
+    url("https://i.postimg.cc/WzTrk7qr/b9f8417d-5f67-42dd-aa10-d6f71dbc990b.png")
+    center/cover no-repeat;
+  display:flex;align-items:center;justify-content:center;
+  text-align:center;
+}
+.hero-content{
+  width:min(1100px,90%);
+  padding-top:85px;
+}
+.eyebrow{
+  font-size:10px;letter-spacing:4px;color:#e5c99c;
+  margin-bottom:20px;
+}
+.hero h1{
+  font-family:'Playfair Display',serif;
+  font-weight:300;font-size:clamp(55px,8vw,105px);
+  letter-spacing:5px;line-height:1.15;
+}
+.hero-description{
+  font-size:14px;font-weight:300;
+  margin-top:16px;color:#f4f0e8;
 }
 
-.select-input{
-    border-radius:100px;
+/* HIGHLIGHT BAR */
+.highlights{
+  display:grid;grid-template-columns:repeat(3,1fr);
+  margin:65px auto 0;max-width:960px;
+  border-top:1px solid #ffffff70;
+  border-bottom:1px solid #ffffff70;
+}
+.highlight{
+  padding:23px 15px;
+  border-right:1px solid #ffffff45;
+}
+.highlight:last-child{border:0}
+.highlight-label{font-size:10px;color:#e2cba7;margin-bottom:12px}
+.highlight h2{
+  font-family:'Playfair Display',serif;
+  font-size:27px;font-weight:400;margin-bottom:7px;
+}
+.highlight p{font-size:10px;color:#e8e4dc;font-weight:300;line-height:1.8}
+
+.actions{display:flex;justify-content:center;gap:13px;margin-top:32px}
+.btn{
+  display:inline-flex;align-items:center;justify-content:center;
+  min-width:155px;padding:13px 23px;border-radius:30px;
+  font-family:inherit;font-size:11px;transition:.3s;
+  border:1px solid #fff;color:#fff;
+}
+.btn-gold{background:var(--gold);border-color:var(--gold);color:#24372e}
+.btn:hover{background:#fff;border-color:#fff;color:var(--green)}
+
+.scroll{
+  position:absolute;bottom:25px;left:50%;
+  transform:translateX(-50%);
+  font-size:9px;letter-spacing:3px;color:#fff;
+}
+.scroll:after{
+  content:"";display:block;height:27px;width:1px;
+  background:#fff;margin:10px auto 0;
 }
 
-.select-input option{
-    background:#2c376f;
-    color:white;
-    border-radius:14px;
+/* INTRO */
+.intro{
+  padding:95px 20px 75px;text-align:center;
+  background:var(--cream);
 }
-input[type="date"]::-webkit-calendar-picker-indicator{
-    filter: invert(1);
-    cursor: pointer;
+.kicker{font-size:10px;letter-spacing:4px;color:#aa895e}
+.intro h2{
+  font-family:'Playfair Display',serif;
+  font-weight:400;font-size:36px;color:var(--green);
+  margin:15px 0;
 }
-.promo-banner{
-    background: linear-gradient(
-        90deg,
-        #334290 0%,
-        #6c7ccc 45%,
-        #5c6cbd 100%
-    );
+.intro p{
+  max-width:700px;margin:auto;color:#77796f;
+  font-size:13px;line-height:2.1;font-weight:300;
 }
-@media (max-width:768px){
 
-    .price-box{
-        padding:10px 16px;
-    }
-
-    .price-main{
-        font-size:26px;
-    }
-
-    .btn-booking{
-        padding:12px 20px;
-        font-size:12px;
-    }
-
+/* PHOTO SECTION */
+.photo-section{
+  padding:0 6% 90px;background:var(--cream);
 }
-input{
-    color:#334290;
+.photo-grid{
+  display:grid;grid-template-columns:1.3fr 1fr 1fr;
+  gap:13px;max-width:1250px;margin:auto;
+}
+.photo{
+  height:320px;position:relative;overflow:hidden;background:#ddd;
+}
+.photo img{
+  width:100%;height:100%;object-fit:cover;
+  transition:transform .6s;
+}
+.photo:hover img{transform:scale(1.05)}
+.photo-caption{
+  position:absolute;bottom:0;left:0;width:100%;
+  padding:35px 18px 18px;color:white;
+  background:linear-gradient(transparent,#10251edb);
+}
+.photo-caption h3{
+  font-family:'Playfair Display',serif;
+  font-size:20px;font-weight:400;
+}
+.photo-caption p{font-size:10px;color:#eee;margin-top:5px}
+
+/* FEATURES */
+.facilities{
+  background:#fff;padding:85px 6%;
+  scroll-margin-top:20px;
+}
+.section-heading{text-align:center;margin-bottom:42px}
+.section-heading h2{
+  font-family:'Playfair Display',serif;
+  color:var(--green);font-size:34px;font-weight:400;margin-top:12px;
+}
+.facility-grid{
+  max-width:1150px;margin:auto;
+  display:grid;grid-template-columns:repeat(3,1fr);gap:20px;
+}
+.facility{
+  border:1px solid #e9e3d9;padding:29px 25px;
+  text-align:center;background:#fff;
+}
+.facility-icon{font-size:26px;color:var(--gold);margin-bottom:14px}
+.facility h3{
+  font-family:'Playfair Display',serif;
+  font-size:20px;font-weight:400;color:var(--green);margin-bottom:10px;
+}
+.facility p{font-size:11px;color:#85867f;line-height:1.9}
+
+/* ROOMS CTA */
+.room-cta{
+  padding:90px 20px;text-align:center;color:white;
+  background:
+    linear-gradient(#172c25b8,#172c25d9),
+    url("https://images.unsplash.com/photo-1575429198097-0414ec08e8cd?w=1800")
+    center/cover;
+}
+.room-cta h2{
+  font-family:'Playfair Display',serif;
+  font-size:39px;font-weight:400;margin:12px 0;
+}
+.room-cta p{font-size:12px;color:#e8e5dd;margin-bottom:25px}
+
+/* FOOTER */
+footer{
+  background:var(--deep);color:#d9d6cb;
+  padding:45px 20px;text-align:center;font-size:11px;line-height:2.1;
+  scroll-margin-top:20px;
+}
+.footer-logo{
+  font-family:'Playfair Display',serif;
+  font-size:21px;letter-spacing:3px;color:white;
+}
+footer a{color:#d7bd94}
+
+/* MOBILE */
+@media(max-width:768px){
+  .navbar{height:70px;padding:0 17px}
+  .logo{font-size:16px}
+  .logo span{font-size:7px;letter-spacing:2px}
+  .nav-links{display:none}
+  .hero{min-height:760px}
+  .hero-content{padding-top:55px}
+  .hero h1{font-size:48px;letter-spacing:2px}
+  .hero-description{font-size:12px;line-height:1.9}
+  .highlights{margin-top:45px}
+  .highlight{padding:17px 5px}
+  .highlight-label{font-size:8px}
+  .highlight h2{font-size:17px}
+  .highlight p{font-size:8px}
+  .actions{gap:8px}
+  .btn{min-width:125px;padding:12px 13px;font-size:10px}
+  .intro{padding:65px 22px}
+  .intro h2{font-size:28px}
+  .photo-grid{grid-template-columns:1fr 1fr}
+  .photo{height:210px}
+  .photo:first-child{grid-column:span 2}
+  .photo-caption h3{font-size:16px}
+  .facilities{padding:65px 20px}
+  .section-heading h2{font-size:28px}
+  .facility-grid{grid-template-columns:1fr}
+  .room-cta h2{font-size:29px}
+}
+
+@media(max-width:380px){
+  .hero h1{font-size:40px}
+  .highlight h2{font-size:15px}
 }
 </style>
+</head>
 
-<body class="pb-40">
+<body>
 
-    <div class="promo-banner text-white text-center py-2 text-[10px] font-bold tracking-[0.2em] uppercase">
-        🔥 Flash Sale: 40% OFF Applied • Book Now! 🔥
+<header class="navbar">
+  <a href="new1.html" class="logo">
+    THE PALAYANA
+    <span>HUA HIN</span>
+  </a>
+
+  <nav class="nav-links">
+    <a href="new1.html" data-t="home">หน้าแรก</a>
+    <a href="new2.html" data-t="rooms">ห้องพัก</a>
+    <a href="#facilities" data-t="facilities">สิ่งอำนวยความสะดวก</a>
+    <a href="#contact" data-t="contact">ติดต่อเรา</a>
+  </nav>
+
+  <div class="languages">
+    <button class="active" onclick="changeLang('th',this)">TH</button>
+    <span>/</span>
+    <button onclick="changeLang('en',this)">EN</button>
+    <span>/</span>
+    <button onclick="changeLang('zh',this)">中文</button>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero-content">
+
+    <div class="eyebrow" data-t="eyebrow">
+      BEACHFRONT LUXURY RESORT · CHA-AM
     </div>
 
-    <header class="bg-white border-b-2 border-slate-200 sticky top-0 z-50 px-6 py-4 shadow-sm">
-        <div class="container mx-auto max-w-5xl flex items-center justify-between">
-            <div class="flex items-center gap-4">
-                <img src="https://scontent-bkk1-1.xx.fbcdn.net/v/t39.30808-6/473603589_588083504155776_3047720295070433536_n.jpg?_nc_cat=111&ccb=1-7&_nc_sid=a5f93a&_nc_ohc=nBRqvhyncGIQ7kNvwEKlQXk&_nc_oc=AdpNUw3Lo5YoMx1YdLhXedJaoX8LaCHqdjUCYSfcKa6y2Sa4imYHobrclAIapITm6Ho&_nc_zt=23&_nc_ht=scontent-bkk1-1.xx&_nc_gid=rUK76U7NEpMuDadt1EXBPA&_nc_ss=7b2a8&oh=00_Af4V-yhdnmzOzXLLpxn4Dsv5DYFSWxBoBK-axmYSRgwrtg&oe=6A123729" alt="Logo" class="h-12 w-auto">
-                <div>
-                    <h1 class="text-xl font-black tracking-widest text-slate-800 leading-none uppercase">Resort Ocean Marina Pattaya</h1>
-                    <p class="text-[9px] text-orange-600 font-bold tracking-[0.3em] uppercase mt-1">Pattaya</p>
-                </div>
-            </div>
-        </div>
-    </header>
+    <h1>THE PALAYANA</h1>
 
-    <main class="container mx-auto max-w-5xl px-4 py-12">
-        <div class="grid grid-cols-1 gap-16">
-            
-            <!--SEA OF LOVE-->
-            <div class="room-card relative">
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v1">
-                        <img src="https://i.postimg.cc/mZnyHw30/6.png" class="slider-item">
-                        <img src="https://i.postimg.cc/qM0DRQpL/4599.png" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v1', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v1', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">SEA OF LOVE</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">SEA OF LOVE • package 2 - 3 ท่าน</p>
+    <p class="hero-description" data-t="heroDesc">
+      สัมผัสการพักผ่อนริมทะเล ในบรรยากาศที่เป็นส่วนตัว
+      พร้อมพื้นที่สีเขียวและความสะดวกสบายเหนือระดับ
+    </p>
 
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Room</span><span class="fac-value">( Premier Balcony )</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">3 Meals Included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Seafood Voucher ฿2,000</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">1 Hr Thai Massage</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Two free drinks per person (Alternative Beverage Available)</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Choose one activity (travel accident insurance included)</span></div>
-                            </div>
+    <div class="highlights">
 
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">( มีเตียงเสริมให้ฟรี 1 เตียง )</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v1', -1)" id="bed-minus-v1" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v1">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v1', 1)" id="bed-plus-v1">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">ฟรี 1 เตียง</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v1">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v1" onchange="updatePrice('v1')" class="select-input">
-                                    <option value="4599">2 - 4 ท่าน 4,599.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v1" onchange="updatePrice('v1')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v1" onchange="updatePrice('v1')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between mt-6">
-    <div>
+      <div class="highlight">
+        <div class="highlight-label" data-t="priceLabel">ราคาเริ่มต้น</div>
+        <h2>฿1,800</h2>
+        <p data-t="priceDesc">ต่อคืน · สำหรับ 2 ท่าน</p>
+      </div>
 
-        <div class="price-box">
-            <span class="price-main" id="price-v1">
-                ฿4,599
-            </span>
+      <div class="highlight">
+        <div class="highlight-label" data-t="breakfastLabel">แพ็กเกจห้องพัก</div>
+        <h2 data-t="breakfastTitle">บุฟเฟ่ต์อาหารเช้า</h2>
+        <p data-t="breakfastDesc">ราคาห้องพักรวมอาหารเช้าบุฟเฟ่ต์</p>
+      </div>
 
-            <span class="price-night" id="night-v1">
-                / Night
-            </span>
-        </div>
-
-        <p class="text-xs text-slate-300 mt-2" id="bed-summary-v1"></p>
+      <div class="highlight">
+        <div class="highlight-label" data-t="villaLabel">PRIVATE POOL VILLA</div>
+        <h2 data-t="villaTitle">พูลวิลล่า 3 ห้องนอน</h2>
+        <p data-t="villaDesc">สระว่ายน้ำส่วนตัว · วิวทะเล</p>
+      </div>
 
     </div>
 
-                        <button onclick="book('v1', 'SEA OF LOVE')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-            
-            <!--SMILE OF THE SEA-->
-            <div class="room-card relative">
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v2">
-                        <img src="https://i.postimg.cc/mZnyHw30/6.png" class="slider-item">
-                        <img src="https://i.postimg.cc/gkDS6RJz/5299.png" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v2', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v2', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">SMILE OF THE SEA</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">SMILE OF THE SEA • package 2 - 3 ท่าน</p>
+    <div class="actions">
+      <a href="new2.html" class="btn btn-gold" data-t="viewRooms">ดูห้องพักทั้งหมด</a>
+      <a href="new2.html" class="btn" data-t="bookNow">จองห้องพัก</a>
+    </div>
+  </div>
 
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Room</span><span class="fac-value">( Junior Suite )</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">3 Meals Included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Seafood Voucher ฿2,500</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">1 Hr Thai Massage</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Two free drinks per person (Alternative Beverage Available)</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Choose two activity (travel accident insurance included)</span></div>
-                            </div>
+  <div class="scroll" data-t="scroll">SCROLL TO DISCOVER</div>
+</section>
 
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">( มีเตียงเสริมให้ฟรี 1 เตียง )</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v2', -1)" id="bed-minus-v2" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v2">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v2', 1)" id="bed-plus-v2">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">ฟรี 1 เตียง</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v2">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v2" onchange="updatePrice('v2')" class="select-input">
-                                    <option value="5299">2 - 4 ท่าน 5,299.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v2" onchange="updatePrice('v2')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v2" onchange="updatePrice('v2')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between mt-6">
-    <div>
+<!-- INTRO -->
+<section class="intro">
+  <div class="kicker">THE PALAYANA EXPERIENCE</div>
+  <h2 data-t="introTitle">พักผ่อนอย่างมีสไตล์ ริมชายหาดชะอำ</h2>
+  <p data-t="introDesc">
+    The Palayana Hua Hin รีสอร์ตริมชายหาดที่ผสมผสาน
+    สถาปัตยกรรมไทยเข้ากับความร่วมสมัยอย่างลงตัว
+    รายล้อมด้วยสวนเขตร้อน ห้องพักกว้างขวาง และพูลวิลล่าส่วนตัว
+    ให้คุณได้ใช้เวลาพักผ่อนอย่างเต็มที่กับคนสำคัญ
+  </p>
+</section>
 
-        <div class="price-box">
-            <span class="price-main" id="price-v2">
-                ฿5,299
-            </span>
+<!-- PHOTO GALLERY -->
+<section class="photo-section">
+  <div class="photo-grid">
 
-            <span class="price-night" id="night-v2">
-                / Night
-            </span>
-        </div>
-
-        <p class="text-xs text-slate-300 mt-2" id="bed-summary-v2"></p>
-
+    <div class="photo">
+      <img src="https://i.postimg.cc/SxCyBbvy/resort-photo-sharp-2.jpg" alt="Resort">
+      <div class="photo-caption">
+        <h3 data-t="photo1">บรรยากาศรีสอร์ต</h3>
+        <p data-t="photo1sub">Relax in tropical surroundings</p>
+      </div>
     </div>
 
-                        <button onclick="book('v2', 'SMILE OF THE SEA')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!--SEASIDE SERENITY-->
-            <div class="room-card relative">
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v3">
-                        <img src="https://i.postimg.cc/mZnyHw30/6.png" class="slider-item">
-                        <img src="https://i.postimg.cc/xTRxbHCT/5599.png" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v3', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v3', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">SEASIDE SERENITY</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">SEASIDE SERENITY • package 2 - 3 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Room</span><span class="fac-value">( Marina Front Suite )</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">3 Meals Included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Seafood Voucher ฿3,000</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">1 Hr Thai Massage</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Two free drinks per person (Alternative Beverage Available)</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Choose three activity (travel accident insurance included)</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">( มีเตียงเสริมให้ฟรี 1 เตียง )</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v3', -1)" id="bed-minus-v3" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v3">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v3', 1)" id="bed-plus-v3">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">ฟรี 1 เตียง</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v3">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v3" onchange="updatePrice('v3')" class="select-input">
-                                    <option value="5599">2 - 4 ท่าน 5,599.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v3" onchange="updatePrice('v3')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v3" onchange="updatePrice('v3')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between mt-6">
-    <div>
-
-        <div class="price-box">
-            <span class="price-main" id="price-v3">
-                ฿5,599
-            </span>
-
-            <span class="price-night" id="night-v3">
-                / Night
-            </span>
-        </div>
-
-        <p class="text-xs text-slate-300 mt-2" id="bed-summary-v3"></p>
-
+    <div class="photo">
+      <img src="https://i.postimg.cc/ZK1bs5V5/404dcebf-ecc3-4962-818e-22516ca93a3c.png" alt="Swimming pool">
+      <div class="photo-caption">
+        <h3 data-t="photo2">สระว่ายน้ำ</h3>
+        <p data-t="photo2sub">A refreshing seaside escape</p>
+      </div>
     </div>
 
-                        <button onclick="book('v3', 'SEASIDE SERENITY')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!--FAMILY PARADISE-->
-            <div class="room-card relative">
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v4">
-                        <img src="https://i.postimg.cc/mZnyHw30/6.png" class="slider-item">
-                        <img src="https://i.postimg.cc/Nf4JrTMG/6599.png" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v4', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v4', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">FAMILY PARADISE</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">FAMILY PARADISE • package 4 - 6 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Room</span><span class="fac-value">( 2 Bedroom Suite )</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">3 Meals Included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Seafood Voucher ฿4,000</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">1 Hr Thai Massage</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Two free drinks per person (Alternative Beverage Available)</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Choose four activity (travel accident insurance included)</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">( มีเตียงเสริมให้ฟรี 2 เตียง )</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v4', -1)" id="bed-minus-v4" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v4">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v4', 1)" id="bed-plus-v4">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">ฟรี 2 เตียง</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v4">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v4" onchange="updatePrice('v4')" class="select-input">
-                                    <option value="6599">4 - 6 ท่าน 6,599.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v4" onchange="updatePrice('v4')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v4" onchange="updatePrice('v4')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between mt-6">
-    <div>
-
-        <div class="price-box">
-            <span class="price-main" id="price-v4">
-                ฿6,599
-            </span>
-
-            <span class="price-night" id="night-v4">
-                / Night
-            </span>
-        </div>
-
-        <p class="text-xs text-slate-300 mt-2" id="bed-summary-v4"></p>
-
+    <div class="photo">
+      <img src="https://i.postimg.cc/sg7VkCNs/resort-photo-sharp-3.jpg" alt="Hotel room">
+      <div class="photo-caption">
+        <h3 data-t="photo3">ห้องพัก</h3>
+        <p data-t="photo3sub">Space designed for comfort</p>
+      </div>
     </div>
 
-                        <button onclick="book('v4', 'FAMILY PARADISE')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
+  </div>
+</section>
 
-            <!--Elite Family Getaway-->
-            <div class="room-card relative">
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v5">
-                        <img src="https://i.postimg.cc/mZnyHw30/6.png" class="slider-item">
-                        <img src="https://i.postimg.cc/02fWJmQy/7999.png" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v5', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v5', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">ELITE FAMILY GETAWAY</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">ELITE FAMILY GETAWAY • package 4 - 8 ท่าน</p>
+<!-- FACILITIES -->
+<section class="facilities" id="facilities">
 
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Room</span><span class="fac-value">( Family Suite Balcony )</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">3 Meals Included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Seafood Voucher ฿5,000</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">1 Hr Thai Massage</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Two free drinks per person (Alternative Beverage Available)</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Privileges</span><span class="fac-value">Choose four activity (travel accident insurance included)</span></div>
-                            </div>
+  <div class="section-heading">
+    <div class="kicker">RESORT HIGHLIGHTS</div>
+    <h2 data-t="facilityTitle">ประสบการณ์การพักผ่อน</h2>
+  </div>
 
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">( มีเตียงเสริมให้ฟรี 4 เตียง )</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v5', -1)" id="bed-minus-v5" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v5">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v5', 1)" id="bed-plus-v5">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">ฟรี 4 เตียง</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v5">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v5" onchange="updatePrice('v5')" class="select-input">
-                                    <option value="7999">4 - 8 ท่าน 7,999.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v5" onchange="updatePrice('v5')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v5" onchange="updatePrice('v5')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between mt-6">
-    <div>
+  <div class="facility-grid">
 
-        <div class="price-box">
-            <span class="price-main" id="price-v5">
-                ฿7,999
-            </span>
-
-            <span class="price-night" id="night-v5">
-                / Night
-            </span>
-        </div>
-
-        <p class="text-xs text-slate-300 mt-2" id="bed-summary-v5"></p>
-
+    <div class="facility">
+      <div class="facility-icon">◉</div>
+      <h3 data-t="poolTitle">สระว่ายน้ำริมทะเล</h3>
+      <p data-t="poolDesc">
+        เพลิดเพลินกับสระว่ายน้ำริมทะเลขนาด 300 ตารางเมตร
+        พร้อมพื้นที่พักผ่อนท่ามกลางบรรยากาศเขตร้อน
+      </p>
     </div>
 
-                        <button onclick="book('v5', 'Elite Family Getaway')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ✨Premier Balcony King Bed -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge"> 40% - OFF </div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v6">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327286/1327286/bbf2f097-b7e6-43cf-91e0-99f001257d48.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327267/1327267/d714f6df-32c7-4bf3-930c-8f29f9a7556b.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327268/1327268/e0077f5c-2a58-4fd8-896a-c660c45248a4.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327266/1327266/56de4e18-f32b-4525-8c20-be024de1967c.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327264/1327264/4cc8117e-b5d0-42cf-a046-d5133f16a92a.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327265/1327265/c74abf65-2cd7-495e-ac0b-6844db6b739b.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327263/1327263/95d8a2e9-377d-4bd9-962a-d0a4c31e5ba1.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v6', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v6', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">✨Premier Balcony King Bed</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">Premier Balcony King Bed • ห้องนอนสำหรับ 2-4 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value"> 52m²</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v6', -1)" id="bed-minus-v6" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v6">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v6', 1)" id="bed-plus-v6">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v6">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v6" onchange="updatePrice('v6')" class="select-input">
-                                    <option value="1980">2 ท่าน 1,980.-</option>
-                                    <option value="2480">3 ท่าน 2,480.-</option>
-                                    <option value="2980">4 ท่าน 2,980.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v6" onchange="updatePrice('v6')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v6" onchange="updatePrice('v6')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-    <span class="price-main" id="price-v6">฿1,980</span>
-    <span class="price-night">/ Night</span>
-                        </div>
-                        </div>
-                        <button onclick="book('v6', '✨ Premier Balcony King Bed')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- ✨Premier Balcony Twin Bed -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge"> 40% - OFF </div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v7">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327272/1327272/8ac6aee5-9785-4405-8401-c4c02abf7798.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/901819/901819/a6a79549-f6ea-4b3d-bd9d-6ad3d57c318d.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327273/1327273/11b78cf7-f810-4a15-9457-6c3d3095f9bb.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327271/1327271/1711d98a-89b6-4603-bf03-8412f2b542d3.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327285/1327285/db8a0f00-fc2f-48a1-afd0-bae5a0e68cb4.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327269/1327269/cecdbf5d-7ce5-40c9-a6a5-9464cd6c9426.jpg?auto=format,compress&fit=crop&crop=entropy&w=1920&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v7', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v7', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">✨Premier Balcony Twin Bed</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">Premier Balcony • ห้องนอนสำหรับ 2-4 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value"> 52m²</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v7', -1)" id="bed-minus-v7" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v7">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v7', 1)" id="bed-plus-v7">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v7">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v7" onchange="updatePrice('v7')" class="select-input">
-                                    <option value="1980">2 ท่าน 1,980.-</option>
-                                    <option value="2480">3 ท่าน 2,480.-</option>
-                                    <option value="2980">4 ท่าน 2,980.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v7" onchange="updatePrice('v7')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v7" onchange="updatePrice('v7')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-    <span class="price-main" id="price-v7">฿1,980</span>
-    <span class="price-night">/ Night</span>
-                        </div>
-                        </div>
-                        <button onclick="book('v7', '✨ Premier Balcony Twin Bed')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 🚀 Junior Suite -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge">SAVE 40%</div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v8">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327275/1327275/50e9cf5d-a6cf-478b-9ff1-6951f9efc4b9.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327274/1327274/4c11ed77-3084-438b-9ff6-9e7b9117ede9.png?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327276/1327276/cf75b712-6fd5-4461-baab-50980defd02f.png?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327277/1327277/9dc8e222-51a3-44c5-8f67-aad83155e037.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327278/1327278/55ab5cfa-11b7-44c9-9c00-d5027148529d.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327280/1327280/7e5f59d2-9b27-41be-96ab-916c9f1b05c6.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327279/1327279/ffdea73c-9c8f-4619-b061-2624d2b89f37.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v8', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v8', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">🚀 Junior Suite</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">Junior Suite • ห้องนอน สำหรับ 2-4 ท่าน</p>
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value">51m²</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v8', -1)" id="bed-minus-v8" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v8">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v8', 1)" id="bed-plus-v8">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v8">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v8" onchange="updatePrice('v8')" class="select-input">
-                                    <option value="2400">2 ท่าน 2,400.-</option>
-                                    <option value="2900">3 ท่าน 2,900.-</option>
-                                    <option value="3400">4 ท่าน 3,400.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v8" onchange="updatePrice('v8')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v8" onchange="updatePrice('v8')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-    <span class="price-main" id="price-v8">฿2,400</span>
-    <span class="price-night">/ Night</span>
-                        </div>
-                        </div>
-                        <button onclick="book('v8', '🚀 Junior Suite')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 👑 Marina Front Suite -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge"> 40% - OFF </div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v9">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327291/1327291/5ed35a68-64ab-4e3c-8f7c-6359325dbd54.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327288/1327288/2f7f59c9-1e12-453a-a618-55a1094a312e.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/901881/901881/a8117ff7-c2f7-466e-b95f-cc2bbe06a637.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327290/1327290/274ea4d1-1298-4171-9e3c-f0772b84c543.jpeg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327289/1327289/0072b5df-02f3-4021-9712-7e8fe628b9bc.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/901883/901883/918aa3cc-4c83-4d89-a407-ed661c71b0b0.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/901880/901880/1a37896c-1a96-451f-abec-52d46dc266b3.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/901882/901882/a1f77b89-bfe4-4244-8ca1-dd9fe21a5e5a.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327287/1327287/194448f5-448d-4007-8973-4c3f1517d4ff.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item"> 
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327292/1327292/dcbf5f5d-ba60-473c-98ca-f2a2f306ca7c.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327293/1327293/c0c08d69-1472-41f8-82c2-22f2559de149.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v9', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v9', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">👑 Marina Front Suite</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">Marina Front Suite • ห้องนอน สำหรับ 2-4 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value">62m²</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v9', -1)" id="bed-minus-v9" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v9">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v9', 1)" id="bed-plus-v9">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v9">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v9" onchange="updatePrice('v9')" class="select-input">
-                                    <option value="2800">2 ท่าน 2,800.-</option>
-                                    <option value="3300">3 ท่าน 3,300.-</option>
-                                    <option value="3800">4 ท่าน 3,800.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v9" onchange="updatePrice('v9')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v9" onchange="updatePrice('v9')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-                                <span class="price-main" id="price-v9">฿2,800</span>
-                                <span class="price-night">/ Night</span>
-                            </div>
-                            <p class="text-xs text-slate-400 mt-1" id="bed-summary-v9"></p>
-                        </div>
-                        <button onclick="book('v9', '👑 Marina Front Suite')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 🌕 2 Bedroom Suite (1 King & 2 Twin) -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge"> 40% - OFF </div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v10">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327297/1327297/29da57dc-c3b7-4817-8174-eeb3047bd7da.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327294/1327294/a57cf514-bd9e-4be7-bb78-f86f3b16f05b.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327295/1327295/acfb071c-1ceb-4a8e-b034-a40ed3ff6d65.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327298/1327298/6c261b95-1ad8-435d-b763-169272d72be4.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327296/1327296/a064ccda-c58c-4058-9699-a7818eb71e94.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327300/1327300/0538c67b-9c80-40c3-837e-6d00ed749290.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327301/1327301/931fe534-6b8a-4e52-8745-ef41263f2c1b.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327299/1327299/b13d25c2-c444-4737-9b25-29260958ecde.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v10', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v10', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">🌕 2 Bedroom Suite (1 King & 2 Twin)</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">2 Bedroom Suite (1 King & 2 Twin) • 2 ห้องนอน สำหรับ 4-6 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value">104m²</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v10', -1)" id="bed-minus-v10" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v10">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v10', 1)" id="bed-plus-v10">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v10">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v10" onchange="updatePrice('v10')" class="select-input">
-                                    <option value="3300">4 ท่าน 3,300.-</option>
-                                    <option value="3800">5 ท่าน 3,800.-</option>
-                                    <option value="4300">6 ท่าน 4,300.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v10" onchange="updatePrice('v10')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v10" onchange="updatePrice('v10')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-                                <span class="price-main" id="price-v10">฿3,300</span>
-                                <span class="price-night">/ Night</span>
-                            </div>
-                            <p class="text-xs text-slate-400 mt-1" id="bed-summary-v10"></p>
-                        </div>
-                        <button onclick="book('v10', '🌕 2 Bedroom Suite (1 King & 2 Twin)')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-            <!-- 💎 Family Suite Balcony -->
-            <div class="room-card relative">
-                <div class="absolute top-6 right-6 discount-badge"> 40% - OFF </div>
-                <div class="slider-container">
-                    <div class="slider-wrapper" id="slider-v11">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327304/1327304/ce08c5f5-e4e9-40ee-bcef-73fa7d8923ff.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327303/1327303/35829d03-c922-4d14-a852-121a140bb0fa.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327302/1327302/a59a3d7e-9e00-4797-92b9-05f2f22ed453.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327305/1327305/219bcfbb-aee5-4423-b2b5-0a28d3f0b667.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327306/1327306/317bc50c-81a2-4170-8715-377237b2b40b.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327308/1327308/f906a4c3-a896-4c84-ab4c-324b261f0e79.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327307/1327307/4474fca9-b14f-4737-a2ec-a77263789c20.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                        <img src="https://tbb-prod-apac.imgix.net/attachments/room_type_photos/images/1327309/1327309/971d0d50-1b2d-47f7-9b9b-5a5b14fde62c.jpg?auto=format,compress&fit=crop&crop=entropy&w=1189&q=75" class="slider-item">
-                    </div>
-                    <button class="absolute left-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v11', -1)">❮</button>
-                    <button class="absolute right-4 top-1/2 -translate-y-1/2 nav-btn" onclick="moveSlide('v11', 1)">❯</button>
-                </div>
-                <div class="p-8">
-                    <div class="flex flex-col md:flex-row justify-between gap-6 mb-8">
-                        <div class="flex-1">
-                            <h3 class="text-3xl font-bold text-white uppercase tracking-tight">💎 Family Suite Balcony</h3>
-                            <p class="text-xs font-bold text-[#ffffff] mt-1 mb-6 uppercase tracking-widest">Family Suite Balcony • 2 ห้องนอน สำหรับ 4-6 ท่าน</p>
-
-                            <div class="grid grid-cols-2 md:grid-cols-3 gap-4 border-t pt-6 border-slate-100">
-                                <div class="amenity-tag"><span class="fac-label">Bedroom</span><span class="fac-value">Master suite, King-sized bed</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Bathroom</span><span class="fac-value">Fully equipped bathroom</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Views</span><span class="fac-value">Exclusive ocean view</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Soaking tub</span><span class="fac-value">Premium bathtub included</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Free WiFi</span><span class="fac-value">High-speed connectivity</span></div>
-                                <div class="amenity-tag"><span class="fac-label">Meals</span><span class="fac-value">Free Breakfast & Dinner</span></div>
-                            </div>
-
-                            <!-- Extra Bed -->
-                            <div class="extra-bed-section">
-                                <div class="extra-bed-label">🛏️ เสริมเตียง (สูงสุด 4 ท่าน • ท่านละ ฿500)</div>
-                                <div class="flex items-center gap-4">
-                                    <div class="extra-bed-controls">
-                                        <button class="bed-btn" onclick="changeBed('v11', -1)" id="bed-minus-v11" disabled>−</button>
-                                        <div class="bed-count" id="bed-count-v11">0</div>
-                                        <button class="bed-btn" onclick="changeBed('v11', 1)" id="bed-plus-v11">+</button>
-                                    </div>
-                                    <div>
-                                        <div class="extra-bed-info">เพิ่มเตียงเสริมสำหรับแขกเพิ่มเติม</div>
-                                        <div class="extra-bed-cost" id="bed-cost-v11">฿0 / คืน</div>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                        <div class="flex flex-wrap gap-3 items-end">
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">จำนวนท่าน</label>
-                                <select id="guest-v11" onchange="updatePrice('v11')" class="select-input">
-                                    <option value="3600">4 ท่าน 3,600.-</option>
-                                    <option value="4100">5 ท่าน 4,100.-</option>
-                                    <option value="4600">6 ท่าน 4,600.-</option>
-                                </select>
-                            </div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-in</label><input type="date" id="in-v11" onchange="updatePrice('v11')" class="date-input"></div>
-                            <div class="flex flex-col"><label class="text-[9px] font-bold text-slate-400 uppercase">Check-out</label><input type="date" id="out-v11" onchange="updatePrice('v11')" class="date-input"></div>
-                        </div>
-                    </div>
-                    <div class="flex items-center justify-between">
-                        <div>
-                            <div class="price-box">
-                                <span class="price-main" id="price-v11">฿3,600</span>
-                                <span class="price-night">/ Night</span>
-                            </div>
-                            <p class="text-xs text-slate-400 mt-1" id="bed-summary-v11"></p>
-                        </div>
-                        <button onclick="book('v11', 'Family Suite Balcony')" class="btn-booking text-white px-12 py-4 font-bold text-sm uppercase tracking-widest shadow-lg">Reserve Now</button>
-                    </div>
-                </div>
-            </div>
-
-        </div>
-    </main>
-
-    <div id="booking-bar" class="fixed bottom-0 left-0 right-0 bg-slate-900/98 backdrop-blur-xl text-white p-8 transform translate-y-full transition-all duration-700 z-[100] border-t border-[#334290]">
-        <div class="container mx-auto max-w-5xl flex flex-col md:flex-row justify-between items-center gap-6">
-            <div class="flex items-center gap-4">
-                <button onclick="clearCart()" class="text-xs text-[#000000] hover:underline">ล้างทั้งหมด</button>
-                <div>
-                    <h4 class="font-black text-xl text-[#334290] uppercase tracking-tight" id="summary-name"> Selected room </h4>
-                    <p class="text-[10px] text-slate-400 font-bold uppercase tracking-widest" id="summary-info"> CHECK DETAILS BEFORE PROCEEDING </p>
-                </div>
-            </div>
-            <div class="flex items-center gap-10">
-                <div class="text-right">
-                    <p class="text-[10px] font-bold text-slate-500 uppercase">Grand Total</p>
-                    <p class="text-4xl font-black text-white" id="summary-total">฿0</p>
-                </div>
-                <button onclick="toggleModal(true)" class="bg-[#334290] text-white px-12 py-5 rounded-xl font-black text-sm uppercase tracking-widest hover:bg-white hover:text-[#334290] transition-all shadow-lg">Confirm Booking</button>
-            </div>
-        </div>
+    <div class="facility">
+      <div class="facility-icon">✧</div>
+      <h3 data-t="spaTitle">The Yana Spa</h3>
+      <p data-t="spaDesc">
+        ผ่อนคลายด้วยบริการสปาและทรีตเมนต์
+        ในบรรยากาศที่สงบและเป็นส่วนตัว
+      </p>
     </div>
 
-    <div id="user-modal" class="fixed inset-0 bg-slate-900/80 backdrop-blur-md z-[200] hidden flex items-center justify-center p-4">
-        <div class="bg-white rounded-[2.5rem] w-full max-w-md p-10 shadow-2xl border-4 border-slate-100 relative">
-            <h2 class="text-2xl font-black text-slate-800 uppercase mb-1">Booking Details</h2>
-            <div class="space-y-6 mt-8">
-                <div>
-                    <label class="fac-label block mb-2 text-[#334290]">Full Name</label>
-                    <input type="text" id="user-name" placeholder="Enter your name" class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl font-bold text-slate-800 outline-none focus:border-[#334290] transition-all">
-                </div>
-                <div>
-                    <label class="fac-label block mb-2 text-[#334290]">Phone Number</label>
-                    <input type="tel" id="user-phone" maxlength="10" pattern="[0-9]*" inputmode="numeric" oninput="this.value = this.value.replace(/[^0-9]/g, '');" placeholder="08XXXXXXXX" class="w-full bg-slate-50 border border-slate-200 p-4 rounded-xl font-bold text-slate-800 outline-none focus:border-[#334290] transition-all">
-                </div>
-            </div>
-            <div class="flex gap-3 mt-10 border-t pt-8">
-                <button onclick="toggleModal(false)" class="flex-1 py-4 font-bold uppercase text-xs text-slate-400">Cancel</button>
-                <button onclick="sendToDiscord()" class="flex-[2] py-4 bg-[#334290] text-white rounded-xl font-bold uppercase text-xs tracking-widest"> Send Booking </button>
-            </div>
-        </div>
+    <div class="facility">
+      <div class="facility-icon">⌂</div>
+      <h3 data-t="familyTitle">พักผ่อนสำหรับครอบครัว</h3>
+      <p data-t="familyDesc">
+        มีสระว่ายน้ำสำหรับเด็กและพื้นที่เล่นสำหรับเด็ก
+        เพื่อให้ทุกคนในครอบครัวสนุกกับวันพักผ่อน
+      </p>
     </div>
 
-    <script>
-        // --- Slider Logic ---
-        const slideIndexes = { v1: 0, v2: 0, v3: 0, v4: 0, v5: 0, v6: 0, v7: 0, v8: 0, v9: 0, v10: 0, v11: 0 };
-        function moveSlide(id, step) {
-            const wrapper = document.getElementById('slider-' + id);
-            if (!wrapper) return; 
-            const items = wrapper.querySelectorAll('.slider-item');
-            if (items.length === 0) return; 
-            slideIndexes[id] = (slideIndexes[id] + step + items.length) % items.length;
-            wrapper.style.transform = `translateX(-${slideIndexes[id] * 100}%)`;
-        }
+  </div>
+</section>
 
-        // --- Extra Bed Config ---
-        const extraBedMax = {v1: 0, v2: 0, v3: 0, v4: 0, v5: 0, v6: 1, v7: 1, v8: 1, v9: 1, v10: 2, v11: 2 };
-        const extraBedCounts = { v1: 0, v2: 0, v3: 0, v4: 0, v5: 0, v6: 0, v7: 0, v8: 0, v9: 0, v10: 0, v11: 0 };
-        const extraBedPricePerPerson = 500;
+<!-- ROOM CTA -->
+<section class="room-cta">
+  <div class="kicker">YOUR STAY, YOUR MOMENT</div>
+  <h2 data-t="ctaTitle">ค้นพบห้องพักที่ใช่สำหรับคุณ</h2>
+  <p data-t="ctaDesc">
+    เลือกห้องพักที่เหมาะกับวันพักผ่อนของคุณ
+  </p>
+  <a href="new2.html" class="btn btn-gold" data-t="viewRooms">
+    ดูห้องพักทั้งหมด
+  </a>
+</section>
 
-        function changeBed(id, delta) {
-            const max = extraBedMax[id];
-            const current = extraBedCounts[id];
-            const next = current + delta;
-            if (next < 0 || next > max) return;
+<footer id="contact">
+  <div class="footer-logo">THE PALAYANA HUA HIN</div>
+  <p data-t="footerText">A PRIVATE BEACHFRONT ESCAPE</p>
+  <p>1390/19 Petchkasem Road, Cha-Am, Phetchaburi</p>
+  <p>Tel. +66 32 406 111</p>
+  <p><a href="https://thepalayana.com/" target="_blank" rel="noopener noreferrer">www.thepalayana.com</a></p>
+</footer>
 
-            extraBedCounts[id] = next;
-            document.getElementById('bed-count-' + id).innerText = next;
+<script>
+const dictionary = {
+ th:{
+  home:"หน้าแรก",rooms:"ห้องพัก",facilities:"สิ่งอำนวยความสะดวก",
+  contact:"ติดต่อเรา",eyebrow:"BEACHFRONT LUXURY RESORT · CHA-AM",
+  heroDesc:"สัมผัสการพักผ่อนริมทะเล ในบรรยากาศที่เป็นส่วนตัว พร้อมพื้นที่สีเขียวและความสะดวกสบายเหนือระดับ",
+  priceLabel:"ราคาเริ่มต้น",priceDesc:"ต่อคืน · สำหรับ 2 ท่าน",
+  breakfastLabel:"แพ็กเกจห้องพัก",breakfastTitle:"บุฟเฟ่ต์อาหารเช้า",
+  breakfastDesc:"ราคาห้องพักรวมอาหารเช้าบุฟเฟ่ต์",
+  villaLabel:"PRIVATE POOL VILLA",villaTitle:"พูลวิลล่า 3 ห้องนอน",
+  villaDesc:"สระว่ายน้ำส่วนตัว · วิวทะเล",
+  viewRooms:"ดูห้องพักทั้งหมด",bookNow:"จองห้องพัก",
+  scroll:"เลื่อนลงเพื่อค้นพบ",
+  introTitle:"พักผ่อนอย่างมีสไตล์ ริมชายหาดชะอำ",
+  introDesc:"The Palayana Hua Hin รีสอร์ตริมชายหาดที่ผสมผสานสถาปัตยกรรมไทยเข้ากับความร่วมสมัยอย่างลงตัว รายล้อมด้วยสวนเขตร้อน ห้องพักกว้างขวาง และพูลวิลล่าส่วนตัว ให้คุณได้ใช้เวลาพักผ่อนอย่างเต็มที่กับคนสำคัญ",
+  photo1:"บรรยากาศรีสอร์ต",photo1sub:"พักผ่อนท่ามกลางสวนเขตร้อน",
+  photo2:"สระว่ายน้ำ",photo2sub:"เติมเต็มวันพักผ่อนริมทะเล",
+  photo3:"ห้องพัก",photo3sub:"พื้นที่พักผ่อนที่ออกแบบเพื่อความสบาย",
+  facilityTitle:"ประสบการณ์การพักผ่อน",
+  poolTitle:"สระว่ายน้ำริมทะเล",
+  poolDesc:"เพลิดเพลินกับสระว่ายน้ำริมทะเลขนาด 300 ตารางเมตร พร้อมพื้นที่พักผ่อนท่ามกลางบรรยากาศเขตร้อน",
+  spaTitle:"The Yana Spa",
+  spaDesc:"ผ่อนคลายด้วยบริการสปาและทรีตเมนต์ ในบรรยากาศที่สงบและเป็นส่วนตัว",
+  familyTitle:"พักผ่อนสำหรับครอบครัว",
+  familyDesc:"มีสระว่ายน้ำสำหรับเด็กและพื้นที่เล่นสำหรับเด็ก เพื่อให้ทุกคนในครอบครัวสนุกกับวันพักผ่อน",
+  ctaTitle:"ค้นพบห้องพักที่ใช่สำหรับคุณ",
+  ctaDesc:"เลือกห้องพักที่เหมาะกับวันพักผ่อนของคุณ",
+  footerText:"A PRIVATE BEACHFRONT ESCAPE"
+ },
+ en:{
+  home:"Home",rooms:"Accommodation",facilities:"Facilities",contact:"Contact",
+  eyebrow:"BEACHFRONT LUXURY RESORT · CHA-AM",
+  heroDesc:"Discover a peaceful beachfront retreat surrounded by tropical gardens and thoughtful comforts.",
+  priceLabel:"STARTING FROM",priceDesc:"Per night · For 2 guests",
+  breakfastLabel:"ROOM PACKAGE",breakfastTitle:"Buffet Breakfast",
+  breakfastDesc:"Room rate includes buffet breakfast",
+  villaLabel:"PRIVATE POOL VILLA",villaTitle:"3-Bedroom Pool Villa",
+  villaDesc:"Private swimming pool · Sea view",
+  viewRooms:"EXPLORE ROOMS",bookNow:"BOOK YOUR STAY",
+  scroll:"SCROLL TO DISCOVER",
+  introTitle:"A Relaxed Beachfront Escape in Cha-Am",
+  introDesc:"The Palayana Hua Hin is a beachfront resort blending Thai architectural heritage with contemporary design. Surrounded by tropical gardens, spacious accommodation and private pool villas, it offers a relaxing setting for memorable moments.",
+  photo1:"Resort Atmosphere",photo1sub:"Relax in tropical surroundings",
+  photo2:"Swimming Pool",photo2sub:"A refreshing seaside escape",
+  photo3:"Accommodation",photo3sub:"Space designed for comfort",
+  facilityTitle:"Resort Experiences",
+  poolTitle:"Oceanfront Swimming Pool",
+  poolDesc:"Enjoy the 300-square-metre oceanfront pool and relax in beautiful tropical surroundings.",
+  spaTitle:"The Yana Spa",
+  spaDesc:"Unwind with spa treatments and wellness experiences in a peaceful setting.",
+  familyTitle:"Family Friendly",
+  familyDesc:"A dedicated children's pool and indoor play area make family holidays more enjoyable.",
+  ctaTitle:"Find Your Perfect Stay",
+  ctaDesc:"Explore accommodation for your next seaside escape.",
+  footerText:"A PRIVATE BEACHFRONT ESCAPE"
+ },
+ zh:{
+  home:"首页",rooms:"客房",facilities:"设施",contact:"联系我们",
+  eyebrow:"BEACHFRONT LUXURY RESORT · CHA-AM",
+  heroDesc:"在海滨与热带花园之间，享受宁静舒适的度假时光。",
+  priceLabel:"起价",priceDesc:"每晚 · 适合2位客人",
+  breakfastLabel:"客房套餐",breakfastTitle:"自助早餐",
+  breakfastDesc:"房价包含自助早餐",
+  villaLabel:"私人泳池别墅",villaTitle:"三卧室泳池别墅",
+  villaDesc:"私人泳池 · 海景",
+  viewRooms:"查看所有客房",bookNow:"立即预订",
+  scroll:"向下探索",
+  introTitle:"在七岩海滨享受悠闲假期",
+  introDesc:"The Palayana Hua Hin 是一家海滨度假酒店，将泰式建筑传统与现代设计融为一体。酒店拥有热带花园、宽敞客房及私人泳池别墅，为您与家人朋友带来舒适的度假体验。",
+  photo1:"度假村氛围",photo1sub:"置身热带花园",
+  photo2:"游泳池",photo2sub:"享受海滨悠闲时光",
+  photo3:"客房",photo3sub:"舒适宽敞的住宿空间",
+  facilityTitle:"度假体验",
+  poolTitle:"海滨游泳池",
+  poolDesc:"享受300平方米的海滨泳池，在热带景色中放松身心。",
+  spaTitle:"The Yana Spa",
+  spaDesc:"在宁静舒适的环境中享受水疗护理与放松体验。",
+  familyTitle:"家庭友好设施",
+  familyDesc:"设有儿童泳池及室内儿童游乐区，让全家享受愉快假期。",
+  ctaTitle:"寻找适合您的客房",
+  ctaDesc:"探索适合您海滨假期的住宿选择。",
+  footerText:"A PRIVATE BEACHFRONT ESCAPE"
+ }
+};
 
-            // Update minus/plus buttons
-            document.getElementById('bed-minus-' + id).disabled = (next === 0);
-            document.getElementById('bed-plus-' + id).disabled = (next === max);
+function changeLang(lang,button){
+ document.documentElement.lang=lang;
 
-            // Update cost display
-            const costPerNight = next * extraBedPricePerPerson;
-            document.getElementById('bed-cost-' + id).innerText = costPerNight > 0
-                ? `+฿${costPerNight.toLocaleString()} / คืน`
-                : '฿0 / คืน';
+ document.querySelectorAll(".languages button").forEach(b=>{
+   b.classList.remove("active");
+ });
 
-            // Refresh price display
-            updatePrice(id);
+ button.classList.add("active");
 
-            // Update cart if already booked
-            updateCartIfBooked(id);
-        }
-
-        // --- Initial Config ---
-        window.onload = () => {
-            const today = new Date().toISOString().split('T')[0];
-            document.querySelectorAll('input[type="date"]').forEach(input => {
-                input.setAttribute('min', today);
-            });
-        };
-
-        let bookingCart = [];
-
-        // --- Core Calculation Logic ---
-        function updatePrice(id) {
-            const basePricePerNight = parseInt(document.getElementById('guest-' + id).value);
-            const extraBeds = extraBedCounts[id];
-            const extraPerNight = extraBeds * extraBedPricePerPerson;
-            const totalPerNight = basePricePerNight + extraPerNight;
-
-            const cin = document.getElementById('in-' + id).value;
-            const cout = document.getElementById('out-' + id).value;
-            
-            const roomNames = { 
-                v1: 'SEA OF LOVE', 
-                v2: 'SMILE OF THE SEA', 
-                v3: 'SEASIDE SERENITY', 
-                v4: 'FAMILY PARADISE', 
-                v5: "ELITE FAMILY GETAWAY",
-                v6: "Premier Balcony King Bed",
-                v7: 'Premier Balcony Twin Bed',
-                v8: 'Junior Suite King Bed', 
-                v9: 'Marina Front Suite', 
-                v10: "2 Bedroom Suite (1 King & 2 Twin)",
-                v11: "Family Suite Balcony",
-            };
-            const name = roomNames[id];
-
-            let nights = 0;
-            nights = Math.ceil((new Date(cout) - new Date(cin)) / 86400000);
-
-if (
-    ['v1','v2','v3','v4','v5'].includes(id)
-    && nights > 2
-){
-
-    alert('จองได้สูงสุด 2 คืน');
-
-    nights = 2;
-
-    let d = new Date(cin);
-
-    d.setDate(d.getDate() + 2);
-
-    document.getElementById('out-' + id).value =
-        d.toISOString().split('T')[0];
+ document.querySelectorAll("[data-t]").forEach(el=>{
+   const key=el.dataset.t;
+   if(dictionary[lang][key]){
+     el.textContent=dictionary[lang][key];
+   }
+ });
 }
+</script>
 
-            let currentTotal = 0;
-
-// v1-v5 ราคาเดิม ไม่คูณคืน
-if (
-    ['v1','v2','v3','v4','v5'].includes(id)
-){
-
-    currentTotal = parseInt(totalPerNight);
-
-} else {
-
-    // ห้องอื่นคิดตามคืน
-    currentTotal =
-        nights > 0
-        ? parseInt(totalPerNight) * nights
-        : parseInt(totalPerNight);
-}
-
-document.getElementById('price-' + id).innerText =
-    `฿${currentTotal.toLocaleString()}`;
-
-            // Show bed summary under price
-            const bedSummaryEl = document.getElementById('bed-summary-' + id);
-            if (bedSummaryEl) {
-                if (extraBeds > 0) {
-                    bedSummaryEl.innerText = `รวมเสริมเตียง ${extraBeds} ท่าน (+฿${(extraBeds * extraBedPricePerPerson).toLocaleString()}/คืน)`;
-                } else {
-                    bedSummaryEl.innerText = '';
-                }
-            }
-
-            // Update cart if villa already in cart
-            const existingIndex = bookingCart.findIndex(item => item.RoomName === name);
-            if (existingIndex > -1) {
-                if (nights > 0) {
-                    const guestSelect = document.getElementById('guest-' + id);
-                    const guestText = guestSelect.options[guestSelect.selectedIndex].text.split(' ')[0] + " ท่าน";
-                    bookingCart[existingIndex] = {
-                        roomName: name,
-                        guests: guestText,
-                        nights: nights,
-                        checkIn: cin,
-                        checkOut: cout,
-                        totalPrice: currentTotal,
-                        extraBeds: extraBeds
-                    };
-                    updateSummary();
-                } else {
-                    bookingCart.splice(existingIndex, 1);
-                    updateSummary();
-                }
-            }
-        }
-
-        function updateCartIfBooked(id) {
-            const villaNames = { v1: 'LUXURY HIDEAWAY', v2: 'SMILE OF THE SEA', v3: 'SEASIDE SERENITY', v4: "Family Paradise", v5: "Elite Family Getaway", v6: "Premier Balcony King Bed", v7: "Premier Balcony Twin Bed", v8: "Junior Suite", v9: "Marina Front Suite", v10: "2 Bedroom Suite (1 King & 2 Twin)", v11: "Family Suite Balcony" };
-            const name = villaNames[id];
-            const existingIndex = bookingCart.findIndex(item => item.RoomName === name);
-            if (existingIndex > -1) {
-                updatePrice(id);
-            }
-        }
-
-        function clearCart() {
-            bookingCart = [];
-            updateSummary();
-        }
-
-        function book(id, name) {
-            const basePricePerNight = parseInt(document.getElementById('guest-' + id).value);
-            const extraBeds = extraBedCounts[id];
-            const extraPerNight = extraBeds * extraBedPricePerPerson;
-            const totalPerNight = basePricePerNight + extraPerNight;
-
-            const cin = document.getElementById('in-' + id).value;
-            const cout = document.getElementById('out-' + id).value;
-            const guestSelect = document.getElementById('guest-' + id);
-            const guestText = guestSelect.options[guestSelect.selectedIndex].text.split(' ')[0] + " ท่าน";
-
-            if (!cin || !cout) return alert("โปรดเลือกวันที่ก่อน!");
-            const nights = Math.ceil((new Date(cout) - new Date(cin)) / 86400000);
-            if (nights <= 0) return alert("วันที่ Check-out ต้องหลังจาก Check-in!");
-
-            let totalForThisRoom;
-
-// v1-v5 ราคาเดิม
-if (
-    ['v1','v2','v3','v4','v5'].includes(id)
-){
-
-    totalForThisRoom = totalPerNight;
-
-} else {
-
-    // ห้องอื่นคิดตามคืน
-    totalForThisRoom = nights * totalPerNight;
-}
-            
-            const existingRoomIndex = bookingCart.findIndex(item => item.RoomName === name);
-            const roomData = {
-                RoomName: name,
-                guests: guestText,
-                nights: nights,
-                checkIn: cin,
-                checkOut: cout,
-                totalPrice: totalForThisRoom,
-                extraBeds: extraBeds
-            };
-
-            if (existingRoomIndex > -1) {
-                bookingCart[existingRoomIndex] = roomData;
-            } else {
-                bookingCart.push(roomData);
-            }
-
-            updateSummary();
-        }
-
-        function updateSummary() {
-            if (bookingCart.length === 0) {
-                document.getElementById('booking-bar').classList.add('translate-y-full');
-                return;
-            }
-
-            let grandTotal = 0;
-            bookingCart.forEach(item => { grandTotal += item.totalPrice; });
-
-            document.getElementById('summary-name').innerText = `เลือกแล้ว ${bookingCart.length}ห้อง`;
-            document.getElementById('summary-info').innerText = "ราคาสรุปจะอัปเดตตามวันที่เลือกปัจจุบัน";
-            document.getElementById('summary-total').innerText = `฿${grandTotal.toLocaleString()}`;
-            document.getElementById('booking-bar').classList.remove('translate-y-full');
-        }
-
-        function toggleModal(show) {
-            document.getElementById('user-modal').classList.toggle('hidden', !show);
-        }
-
-        function sendToDiscord() {
-            const userName = document.getElementById('user-name').value;
-            const phone = document.getElementById('user-phone').value;
-            if(!userName || phone.length < 10) return alert("กรอกข้อมูลให้ครบถ้วน!");
-            
-            let grandTotal = 0;
-            let RoomDetails = "";
-            let afirstroom = bookingCart[0].RoomName;
-
-            bookingCart.forEach((item, i) => {
-                grandTotal += item.totalPrice;
-                const bedNote = item.extraBeds > 0 ? ` | เสริมเตียง ${item.extraBeds} ท่าน` : '';
-                RoomDetails += `\n🏠 ${i+1}. ${item.RoomName}\n   └ ${item.guests}${bedNote} | ${item.nights} คืน | ฿${item.totalPrice.toLocaleString()}\n   └ Check-in: ${item.checkIn} | Out: ${item.checkOut}\n`;
-            });
-
-            const webhookUrl = "https://discord.com/api/webhooks/1484826014004805702/Cw74m0BTseoIrxwy7FcWEZ-LGbSJxP4NBySHcP_SMNc9Ok52gBBpiRAq4fIY3hlVL0T6";
-            
-            const message = {
-                embeds: [{
-                    title: "🔔 [ รายการจองใหม่ - อัปเดตล่าสุด ]",
-                    color: 16744192,
-                    fields: [
-                        { name: "👤 ชื่อลูกค้า", value: userName, inline: true },
-                        { name: "📞 เบอร์โทรศัพท์", value: phone, inline: true },
-                        { name: "📋 รายละเอียดการจอง", value: "```" + RoomDetails + "```" },
-                        { name: "💰 ยอดรวมทั้งสิ้น", value: `฿${grandTotal.toLocaleString()}`, inline: true }
-                    ],
-                    timestamp: new Date(),
-                    footer: { text: `จองทั้งหมด ${bookingCart.length} ห้อง` }
-                }]
-            };
-
-            fetch(webhookUrl, {
-    method: 'POST',
-    headers: {
-        'Content-Type': 'application/json'
-    },
-    body: JSON.stringify(message)
-})
-.then(() => {
-
-    window.location.href =
-    `index copy.html?price=${grandTotal}&cust=${encodeURIComponent(userName)}`;
-
-})
-.catch((error) => {
-    console.log(error);
-});
-}
-    </script>
 </body>
 </html>
